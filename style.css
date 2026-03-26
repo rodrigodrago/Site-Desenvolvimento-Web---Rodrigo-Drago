@@ -1,0 +1,204 @@
+/* index */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+}
+
+.menu {
+    background-color: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+.menu a.atual {
+    color: gray;
+    border-bottom: 2px solid gray;
+}
+
+.apresentacao {
+    text-align: center;
+    padding: 80px 5%;
+
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("img/fundo.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.apresentacao h1 {
+    font-size: 2.5em;
+}
+
+.frase {
+    color: #ccc;
+    margin: 20px 0;
+}
+
+.apresentacao img {
+    width: 40%; /* AJUSTADO */
+    max-width: 200px; /* ADICIONADO */
+    border-radius: 10px;
+    border: 2px solid red;
+}
+/* a background image foi implementada com base no site https://www.w3schools.com/cssref/pr_background-image.php */
+
+.sobre {
+    padding: 5%; /* AJUSTADO */
+    text-align: center;
+}
+
+.sobre h2 {
+    margin-bottom: 10px;
+}
+.lista {
+    list-style-type: none;
+    padding: 0;
+}
+
+.cta {
+    text-align: center;
+    margin: 5%; 
+}
+
+.botao {
+    background-color: red;
+    color: white;
+    padding: 1em 2em; 
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.botao:hover {
+    background-color: darkred;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111;
+    font-size: 14px;
+}
+
+/* contato */
+.contato {
+    padding: 5%; 
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    text-align: left;
+    margin-top: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+.redes {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+}
+
+.redes a:hover {
+    color: red;
+}
+
+/* portfolio */
+.portfolio {
+    text-align: center;
+    padding: 5%; 
+}
+
+
+/* novidades */
+.novidades {
+    padding: 5%; 
+    text-align: center;
+}
+
+.post {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+    background-color: #111;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.post h2 {
+    margin-bottom: 5px;
+}
+
+.data {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .apresentacao h1 {
+        font-size: 2em;
+    }
+
+    .apresentacao img {
+        width: 60%;
+    }
+
+    .post {
+        text-align: center;
+    }
+
+}
